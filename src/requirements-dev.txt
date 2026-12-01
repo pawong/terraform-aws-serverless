@@ -3,5 +3,5 @@
 pytest==9.2.0
 pytest-cov==7.1.0
 mypy==2.4.1
-fastapi-cli==0.0.32
+fastapi-cli==0.0.34
 requests==2.34.2
